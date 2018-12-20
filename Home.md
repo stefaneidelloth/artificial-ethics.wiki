@@ -1,4 +1,4 @@
-Welcome to **artificial-ethics**!
+Welcome to **artificial-ethics.org**!
 
 Imagine, there would be a **very powerful artificial being** (lets call it AI), having tons of artificial intelligence...
 How could we convince that being to let us survive on this planet? 
